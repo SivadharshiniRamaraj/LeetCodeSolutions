@@ -1,6 +1,6 @@
 class Solution {
     public boolean isHappy(int n) {
-        int mul=1,sum=0,m;
+        int sum=0,m;
         HashSet<Integer> s=new HashSet<>();
         while(n>0)
         {
