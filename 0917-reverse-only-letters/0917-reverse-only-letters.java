@@ -4,7 +4,7 @@ class Solution {
         char t[]=s.toCharArray();
         while(i<j)
         {
-            while(i<j && !Character.isLetter(t[i]))
+            while(i<s.length() && !Character.isLetter(t[i]))
             {
                i++;
             }
